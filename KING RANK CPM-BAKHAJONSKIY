@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPM1 Tool</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0d0614;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #fff;
+        }
+        .container {
+            background: linear-gradient(135deg, #1e112a, #130a1c);
+            border: 2px solid #8a2be2;
+            border-radius: 12px;
+            padding: 30px;
+            width: 320px;
+            box-shadow: 0 0 20px rgba(138, 43, 226, 0.4);
+            text-align: center;
+        }
+        h2 {
+            color: #c77dff;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            font-size: 12px;
+            color: #b19cd9;
+            margin-bottom: 25px;
+        }
+        .input-group {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+        label {
+            font-size: 13px;
+            color: #d8b4fe;
+            display: block;
+            margin-bottom: 5px;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            background: #1a0b2e;
+            border: 1px solid #6b21a8;
+            border-radius: 6px;
+            color: #fff;
+            box-sizing: border-box;
+        }
+        input:focus {
+            outline: none;
+            border-color: #a855f7;
+        }
+        .btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(to right, #9333ea, #a855f7);
+            border: none;
+            border-radius: 6px;
+            color: #fff;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background: linear-gradient(to right, #7e22ce, #9333ea);
+        }
+        .footer {
+            margin-top: 20px;
+            font-size: 11px;
+            color: #a78bfa;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>👑 CPM1 Tool</h2>
+        <div class="subtitle">For internal use</div>
+        
+        <form>
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+            
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" placeholder="Enter your password" required>
+            </div>
+            
+            <button type="submit" class="btn">🚀 Inject Rank</button>
+        </form>
+
+        <div class="footer">
+            Made only <b>rahimzodaaaaaaaa</b> & <b>cpm_royalmafia</b>
+        </div>
+    </div>
+
+</body>
+</html>
